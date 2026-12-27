@@ -1,4 +1,4 @@
-﻿categoria;nome;nivel;grupos;porcao;marcas;observacao
+categoria;nome;nivel;grupos;porcao;marcas;observacao
 Frutas;Abacate;A;S;60 g (2 col. sopa);;Contém perseitol, um poliol.
 Frutas;Abacaxi;V;;140 g (1 fatia grossa);r;
 Frutas;Açaí, polpa pura;N;;;;Misturas prontas costumam ter xarope e açúcar.
@@ -432,3 +432,77 @@ Pratos brasileiros;Pamonha;A;S;1/2 unidade;;
 Pratos brasileiros;Curau e canjica doce;R;L;;Dq;
 Pratos brasileiros;Mingau de aveia com leite sem lactose;V;;1 tigela;GD;
 Pratos brasileiros;Lasanha, strudel e salpicão prontos;R;FL;;GWDh;
+Frutas;Abiu;N;;;;Confira os ingredientes e a forma de preparo.
+Frutas;Araçá;N;;;;Confira os ingredientes e a forma de preparo.
+Frutas;Bacuri;N;;;;Confira os ingredientes e a forma de preparo.
+Frutas;Biribá;N;;;;Confira os ingredientes e a forma de preparo.
+Frutas;Cambuci;N;;;;Confira os ingredientes e a forma de preparo.
+Frutas;Cambucá;N;;;;Confira os ingredientes e a forma de preparo.
+Frutas;Cajá-manga;N;;;;Confira os ingredientes e a forma de preparo.
+Frutas;Grumixama;N;;;;Confira os ingredientes e a forma de preparo.
+Frutas;Jenipapo;N;;;;Confira os ingredientes e a forma de preparo.
+Frutas;Mangaba;N;;;;Confira os ingredientes e a forma de preparo.
+Frutas;Sapoti;N;;;;Confira os ingredientes e a forma de preparo.
+Frutas;Uvaia;N;;;;Confira os ingredientes e a forma de preparo.
+Frutas;Umbu-cajá;N;;;;Confira os ingredientes e a forma de preparo.
+Frutas;Fruta-pão cozida;N;;;;Confira os ingredientes e a forma de preparo.
+Frutas;Maçã verde;N;;;;Confira os ingredientes e a forma de preparo.
+Frutas;Pera asiática;N;;;;Confira os ingredientes e a forma de preparo.
+Verduras e legumes;Almeirão;N;;;;Confira os ingredientes e a forma de preparo.
+Verduras e legumes;Mostarda em folhas;N;;;;Confira os ingredientes e a forma de preparo.
+Verduras e legumes;Azedinha;N;;;;Confira os ingredientes e a forma de preparo.
+Verduras e legumes;Alface-americana;N;;;;Confira os ingredientes e a forma de preparo.
+Verduras e legumes;Alface-romana;N;;;;Confira os ingredientes e a forma de preparo.
+Verduras e legumes;Abóbora espaguete;N;;;;Confira os ingredientes e a forma de preparo.
+Verduras e legumes;Couve-manteiga refogada sem temperos;N;;;;Confira os ingredientes e a forma de preparo.
+Verduras e legumes;Rabanete branco (daikon);N;;;;Confira os ingredientes e a forma de preparo.
+Verduras e legumes;Erva-doce, folhas;N;;;;Confira os ingredientes e a forma de preparo.
+Verduras e legumes;Salsão, folhas;N;;;;Confira os ingredientes e a forma de preparo.
+Verduras e legumes;Repolho chinês napa;N;;;;Confira os ingredientes e a forma de preparo.
+Verduras e legumes;Cogumelo eryngui;N;;;;Confira os ingredientes e a forma de preparo.
+Verduras e legumes;Cogumelo enoki;N;;;;Confira os ingredientes e a forma de preparo.
+Verduras e legumes;Cogumelo paris cozido;N;;;;Confira os ingredientes e a forma de preparo.
+Verduras e legumes;Pimentão laranja;N;;;;Confira os ingredientes e a forma de preparo.
+Verduras e legumes;Tomate grape;N;;;;Confira os ingredientes e a forma de preparo.
+Verduras e legumes;Abobrinha amarela;N;;;;Confira os ingredientes e a forma de preparo.
+Verduras e legumes;Nirá;N;;;;Confira os ingredientes e a forma de preparo.
+Verduras e legumes;Alface crespa;N;;;;Confira os ingredientes e a forma de preparo.
+Tubérculos e raízes;Batata-doce roxa;N;;;;Confira os ingredientes e a forma de preparo.
+Tubérculos e raízes;Batata-doce branca;N;;;;Confira os ingredientes e a forma de preparo.
+Tubérculos e raízes;Batata-baroa cozida;N;;;;Confira os ingredientes e a forma de preparo.
+Tubérculos e raízes;Taro;N;;;;Confira os ingredientes e a forma de preparo.
+Tubérculos e raízes;Mandioca cozida;N;;;;Confira os ingredientes e a forma de preparo.
+Tubérculos e raízes;Beterraba em conserva;N;;;;Confira os ingredientes e a forma de preparo.
+Cereais e massas;Arroz negro;N;;;;Confira os ingredientes e a forma de preparo.
+Cereais e massas;Arroz selvagem;N;;;;Confira os ingredientes e a forma de preparo.
+Cereais e massas;Arroz basmati;N;;;;Confira os ingredientes e a forma de preparo.
+Cereais e massas;Farinha de amaranto;N;;;;Confira os ingredientes e a forma de preparo.
+Cereais e massas;Farinha de quinoa;N;;;;Confira os ingredientes e a forma de preparo.
+Cereais e massas;Farinha de trigo-sarraceno;N;;;;Confira os ingredientes e a forma de preparo.
+Cereais e massas;Flocos de quinoa;N;;;;Confira os ingredientes e a forma de preparo.
+Cereais e massas;Macarrão de grão-de-bico;N;;;;Confira os ingredientes e a forma de preparo.
+Cereais e massas;Macarrão de lentilha;N;;;;Confira os ingredientes e a forma de preparo.
+Cereais e massas;Trigo para quibe cozido;N;;;GW;Confira os ingredientes e a forma de preparo.
+Leguminosas;Feijão azuki;N;;;;Confira os ingredientes e a forma de preparo.
+Leguminosas;Feijão jalo;N;;;;Confira os ingredientes e a forma de preparo.
+Leguminosas;Feijão rosinha;N;;;;Confira os ingredientes e a forma de preparo.
+Leguminosas;Feijão manteiguinha;N;;;;Confira os ingredientes e a forma de preparo.
+Leguminosas;Feijão-mungo cozido;N;;;;Confira os ingredientes e a forma de preparo.
+Leguminosas;Ervilha seca partida;N;;;;Confira os ingredientes e a forma de preparo.
+Leguminosas;Lentilha vermelha cozida;N;;;;Confira os ingredientes e a forma de preparo.
+Leguminosas;Feijão-bolinha;N;;;;Confira os ingredientes e a forma de preparo.
+Castanhas e sementes;Semente de cânhamo;N;;;;Confira os ingredientes e a forma de preparo.
+Castanhas e sementes;Semente de melancia;N;;;;Confira os ingredientes e a forma de preparo.
+Castanhas e sementes;Semente de papoula;N;;;;Confira os ingredientes e a forma de preparo.
+Temperos e molhos;Sálvia fresca;N;;;;Confira os ingredientes e a forma de preparo.
+Temperos e molhos;Endro fresco;N;;;;Confira os ingredientes e a forma de preparo.
+Temperos e molhos;Estragão;N;;;;Confira os ingredientes e a forma de preparo.
+Temperos e molhos;Erva-cidreira;N;;;;Confira os ingredientes e a forma de preparo.
+Temperos e molhos;Páprica defumada pura;N;;;;Confira os ingredientes e a forma de preparo.
+Temperos e molhos;Cardamomo;N;;;;Confira os ingredientes e a forma de preparo.
+Temperos e molhos;Sumagre;N;;;;Confira os ingredientes e a forma de preparo.
+Peixes e frutos do mar;Sardinha fresca;N;;;P;Confira os ingredientes e a forma de preparo.
+Peixes e frutos do mar;Pescada branca;N;;;P;Confira os ingredientes e a forma de preparo.
+Peixes e frutos do mar;Saint peter, grelhado;N;;;P;Confira os ingredientes e a forma de preparo.
+Peixes e frutos do mar;Vieira cozida;N;;;C;Confira os ingredientes e a forma de preparo.
+Peixes e frutos do mar;Mexilhão cozido;N;;;C;Confira os ingredientes e a forma de preparo.
