@@ -1,9 +1,27 @@
 {% extends "base.html" %}
 {% block titulo %}Perfil{% endblock %}
 {% block conteudo %}
-<h1>Seu perfil</h1>
-<p class="fraco">Com peso, altura e condições de saúde o site monta o cardápio e marca o que evitar.</p>
-
+<section class="hero">
+  <div>
+    <span class="sobretitulo">Guia FODMAP</span>
+    <h1>Conheça os alimentos com mais clareza.</h1>
+    <p>Explore o catálogo, consulte informações e organize seus registros em um só lugar.</p>
+    <div class="acoes">
+      <a class="acao" href="/alimentos">Explorar alimentos →</a>
+      <a class="secundaria" href="#perfil">Meu perfil</a>
+    </div>
+  </div>
+  <img src="{{ url_for('static', filename='ilustracao.svg') }}" alt="Ilustração de um prato com alimentos variados">
+</section>
+<h2>Explore o site</h2>
+<div class="atalhos">
+  <a class="atalho" href="/alimentos"><span class="icone" aria-hidden="true">▤</span><strong>Catálogo</strong><small>Busque por nome ou categoria.</small></a>
+  <a class="atalho" href="/cardapio"><span class="icone" aria-hidden="true">▦</span><strong>Cardápio</strong><small>Consulte o planejamento semanal.</small></a>
+  <a class="atalho" href="/diario"><span class="icone" aria-hidden="true">✎</span><strong>Diário</strong><small>Registre suas observações.</small></a>
+</div>
+<section class="secao-perfil" id="perfil">
+<h2>Seu perfil</h2>
+<p class="fraco">Se desejar usar os recursos personalizados, preencha os dados abaixo. Para menores de 18 anos, mudanças alimentares precisam de acompanhamento profissional.</p>
 <form id="form-perfil" novalidate>
   <div class="cartao grade">
     <label>Sexo biológico
@@ -49,5 +67,6 @@
   </div>
   <p id="msg-dados" role="status"></p>
 </div>
+</section>
 {% endblock %}
 {% block script %}<script src="{{ url_for('static', filename='js/perfil.js') }}"></script>{% endblock %}
