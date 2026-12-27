@@ -1,0 +1,65 @@
+﻿id;nome;papel;kcal;proteina;minimo;maximo;marcas;peso_unidade;unidade;unidade_plural
+tapioca;Tapioca (goma);cb;240;0;40;100;q;20;col. sopa;col. sopa
+pao_sg;Pão sem glúten;cb;250;4;30;60;;30;fatia;fatias
+aveia;Aveia em flocos;cb;390;14;20;50;G;10;col. sopa;col. sopa
+cuscuz;Cuscuz de milho cozido;cb;113;2.2;80;250;;;;
+biscarroz;Biscoito de arroz;cb;385;8;14;28;;7;unidade;unidades
+pipoca;Pipoca caseira;cb;400;10;15;30;;;;
+ovo;Ovos mexidos ou cozidos;pb;146;13;50;150;E;50;ovo;ovos
+mussarela;Muçarela;pb;290;23;20;40;D;20;fatia;fatias
+minas;Queijo minas meia cura;pb;320;23;20;40;Dth;;;
+leite_sl;Leite sem lactose (ml);pb;45;3.2;150;250;D;;;
+iog_sl;Iogurte natural sem lactose;ls;60;4;120;170;D;;;
+tofu;Tofu firme grelhado;pb;144;15;80;170;S;;;
+pasta_am;Pasta de amendoim;sn;590;25;20;20;A;16;col. sopa;col. sopa
+leite_am;Bebida de amêndoa sem inulina (ml);pb;15;0.6;200;200;N;;;
+banana;Banana pouco madura;fr;92;1.3;95;95;;95;unidade;unidades
+morango;Morango;fr;30;0.9;65;65;;;;
+mamao;Mamão;fr;40;0.5;140;140;;;;
+laranja;Laranja;fr;46;1;130;130;r;130;unidade;unidades
+kiwi;Kiwi;fr;51;1.3;150;150;;75;unidade;unidades
+abacaxi;Abacaxi;fr;48;0.9;140;140;r;;;
+melao;Melão cantaloupe;fr;29;0.7;120;120;;;;
+mexerica;Mexerica;fr;38;0.8;90;90;r;90;unidade;unidades
+goiaba;Goiaba madura;fr;54;1.1;100;100;;;;
+cafe;Café sem leite (ml);dr;4;0.2;100;100;r;;;
+cha_g;Chá de gengibre (ml);dr;1;0;200;200;;;;
+arroz;Arroz branco cozido;cl;128;2.5;60;300;;25;col. sopa;col. sopa
+arroz_int;Arroz integral cozido;cl;124;2.6;60;300;;25;col. sopa;col. sopa
+batata;Batata cozida ou assada;cl;52;1.2;100;350;;;;
+mac;Macarrão de arroz cozido;cl;120;2;80;300;;;;
+quinoa;Quinoa cozida;cl;120;4.4;60;250;;;;
+polenta;Polenta;cl;85;1.8;100;300;;;;
+mandioca;Mandioca cozida;cs;125;0.6;75;75;;;;
+inhame;Inhame cozido;cs;97;2;75;75;;;;
+frango;Frango grelhado;pl;159;32;70;180;m;;;
+patinho;Patinho moído ou bife magro;pl;219;32;70;170;m;;;
+lombo;Lombo suíno assado;pl;210;32;70;160;m;;;
+tilapia;Tilápia assada;pl;128;26;90;200;P;;;
+salmao;Salmão assado;pl;211;23;80;170;P;;;
+atum;Atum em lata sem tempero;pl;116;26;60;140;Ph;;;
+ovo_pl;Omelete ou ovos;pl;146;13;100;200;E;50;ovo;ovos
+tofu_pl;Tofu firme;pl;144;15;100;170;S;;;
+tempeh;Tempeh;pl;193;19;60;100;S;;;
+lentilha;Lentilha em lata, escorrida;lg;110;8;46;46;;;;
+grao;Grão-de-bico em lata, escorrido;lg;140;7;43;43;;;;
+cenoura;Cenoura;vg;34;0.8;75;75;;;;
+abobrinha;Abobrinha;vg;19;1.1;65;65;;;;
+vagem;Vagem;vg;25;1.4;75;75;;;;
+chuchu;Chuchu;vg;19;0.4;75;75;;;;
+berinjela;Berinjela;vg;19;0.7;75;75;;;;
+couve;Couve refogada;vg;27;2.9;60;60;;;;
+espinafre;Espinafre;vg;23;2.9;75;75;;;;
+alface;Alface;vg;11;1.3;60;60;;;;
+pepino;Pepino;vg;10;0.9;75;75;;;;
+cabotia;Abóbora cabotiá;vg;48;1.4;75;75;;;;
+brocolis;Brócolis (flores);vg;25;2.1;75;75;;;;
+repolho;Repolho;vg;24;1.2;75;75;;;;
+rucula;Rúcula;vg;13;1.8;40;40;;;;
+agriao;Agrião;vg;17;2.7;40;40;;;;
+tomate;Tomate;vg;15;1.1;65;65;r;;;
+azeite;Azeite de oliva;go;884;0;8;24;;4;col. chá;col. chá
+nozes;Nozes;sn;620;14;20;20;N;;;
+amendoim;Amendoim;sn;567;26;25;25;A;;;
+abobora_s;Semente de abóbora;sn;560;30;20;20;;;;
+macadamia;Macadâmia;sn;718;8;20;20;N;;;

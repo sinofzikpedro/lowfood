@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block titulo %}Fases{% endblock %}
+{% block conteudo %}
+<h1>As 3 fases</h1>
+<div id="mensagem" role="status"></div>
+<div id="fases" hidden>
+  <h2>1. Eliminação (2 a 6 semanas)</h2>
+  <div class="cartao">
+    <p>Troque os alimentos altos em FODMAP pelos liberados. É temporária.</p>
+    <label>Início <input type="date" id="inicio"></label>
+    <p id="situacao"></p>
+  </div>
+
+  <h2>2. Reintrodução</h2>
+  <p class="fraco">Um teste por vez, 3 dias seguidos, com a porção aumentando. Mantenha o resto da dieta baixo em FODMAP. Sintoma forte: pare. Espere 3 dias sem sintomas antes do próximo. Nunca teste algo a que tem alergia.</p>
+  <div id="testes" class="colunas"></div>
+
+  <h2>3. Personalização</h2>
+  <div class="cartao" id="resumo"></div>
+</div>
+{% endblock %}
+{% block script %}<script src="{{ url_for('static', filename='js/fases.js') }}"></script>{% endblock %}

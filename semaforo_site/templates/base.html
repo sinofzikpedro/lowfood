@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block titulo %}{% endblock %} · Semáforo FODMAP</title>
+  <meta name="description" content="Guia de estudo da dieta low FODMAP: alimentos, cardápio, fases e diário de sintomas.">
+  <link rel="icon" href="{{ url_for('static', filename='icone.svg') }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ url_for('static', filename='estilo.css') }}">
+</head>
+<body>
+  <header>
+    <div class="largura topo">
+      <a class="marca" href="/"><img src="{{ url_for('static', filename='icone.svg') }}" alt="" width="24" height="24"> Semáforo FODMAP</a>
+      <nav>
+        {% for id, rota, nome in [("perfil", "/", "Perfil"), ("cardapio", "/cardapio", "Cardápio"),
+             ("alimentos", "/alimentos", "Alimentos"), ("fases", "/fases", "Fases"), ("diario", "/diario", "Diário")] %}
+        <a href="{{ rota }}" {% if pagina == id %}aria-current="page"{% endif %}>{{ nome }}</a>
+        {% endfor %}
+      </nav>
+    </div>
+  </header>
+  <main class="largura">
+    <noscript><p class="aviso vermelho">Ative o JavaScript para usar o site.</p></noscript>
+    {% block conteudo %}{% endblock %}
+  </main>
+  <footer class="largura">
+    <p>Projeto de estudo. Não substitui médico nem nutricionista. Seus dados ficam salvos neste navegador; o servidor só os usa para calcular e não os guarda.</p>
+  </footer>
+  <script src="{{ url_for('static', filename='js/comum.js') }}"></script>
+  {% block script %}{% endblock %}
+</body>
+</html>

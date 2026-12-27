@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block titulo %}Cardápio{% endblock %}
+{% block conteudo %}
+<h1>Cardápio da semana</h1>
+<div id="mensagem" role="status"></div>
+<div id="plano" hidden>
+  <p class="fraco" id="metas"></p>
+  <div id="avisos"></div>
+  <div class="dias" id="dias"></div>
+  <p class="total" id="total"></p>
+  <div id="refeicoes" class="colunas"></div>
+  <p class="fraco">Pesos do alimento pronto. Deixe 2 a 3 horas entre as refeições e cozinhe sem alho e cebola: use cebolinha verde, ervas e azeite aromatizado.</p>
+  <details class="cartao">
+    <summary><b>Lista de compras da semana</b></summary>
+    <ul id="compras"></ul>
+    <div class="linha"><button type="button" id="copiar">Copiar lista</button><button type="button" id="baixar-lista">Baixar lista</button></div>
+  </details>
+</div>
+{% endblock %}
+{% block script %}<script src="{{ url_for('static', filename='js/cardapio.js') }}"></script>{% endblock %}

@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block titulo %}Perfil{% endblock %}
+{% block conteudo %}
+<h1>Seu perfil</h1>
+<p class="fraco">Com peso, altura e condições de saúde o site monta o cardápio e marca o que evitar.</p>
+
+<form id="form-perfil" novalidate>
+  <div class="cartao grade">
+    <label>Sexo biológico
+      <select name="sexo"><option value="F">Feminino</option><option value="M">Masculino</option></select></label>
+    <label>Idade <input name="idade" type="number" inputmode="numeric" min="2" max="110"></label>
+    <label>Peso (kg) <input name="peso" type="number" inputmode="decimal" step="0.1" min="20" max="300"></label>
+    <label>Altura (cm) <input name="altura" type="number" inputmode="numeric" min="80" max="230"></label>
+    <label>Atividade física
+      <select name="atividade">
+        <option value="1.2">Quase nenhuma</option><option value="1.375" selected>1 a 3 dias por semana</option>
+        <option value="1.55">3 a 5 dias por semana</option><option value="1.725">6 a 7 dias por semana</option>
+      </select></label>
+    <label>Alimentação
+      <select name="dieta"><option value="tudo">Como de tudo</option><option value="vegetariano">Vegetariana</option><option value="vegano">Vegana</option></select></label>
+  </div>
+
+  <h2>Condições de saúde</h2>
+  <div class="opcoes">
+    {% for id, nome in condicoes.items() %}
+    <label><input type="checkbox" name="condicoes" value="{{ id }}"> {{ nome }}</label>
+    {% endfor %}
+  </div>
+
+  <h2>Sinais de alerta</h2>
+  <div class="opcoes">
+    {% for id, nome in alertas.items() %}
+    <label><input type="checkbox" name="alertas" value="{{ id }}"> {{ nome }}</label>
+    {% endfor %}
+  </div>
+
+  <label class="espaco">Outra doença, alergia ou remédio importante <input name="outra" maxlength="200"></label>
+  <p id="erro" class="aviso vermelho" role="alert" hidden></p>
+  <button class="principal">Salvar e montar cardápio</button>
+</form>
+
+<h2>Meus dados</h2>
+<div class="cartao">
+  <p>Para levar seus dados a outro aparelho, baixe o arquivo aqui e carregue-o lá.</p>
+  <div class="linha">
+    <button type="button" id="baixar">Baixar meus dados</button>
+    <label class="botao">Carregar arquivo <input type="file" id="arquivo" accept=".json,application/json" hidden></label>
+    <button type="button" id="apagar">Apagar tudo deste aparelho</button>
+  </div>
+  <p id="msg-dados" role="status"></p>
+</div>
+{% endblock %}
+{% block script %}<script src="{{ url_for('static', filename='js/perfil.js') }}"></script>{% endblock %}

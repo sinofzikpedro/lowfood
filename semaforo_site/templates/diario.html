@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block titulo %}Diário{% endblock %}
+{% block conteudo %}
+<h1>Diário de sintomas</h1>
+<form id="form-diario" class="cartao">
+  <div class="grade">
+    <label>Data <input type="date" name="data" required></label>
+    <label>Fezes (escala de Bristol)
+      <select name="bristol">
+        <option value="0">Não evacuei</option><option value="1">1 - bolinhas duras</option><option value="2">2 - dura e grumosa</option>
+        <option value="3">3 - com rachaduras</option><option value="4" selected>4 - lisa e macia</option><option value="5">5 - pedaços macios</option>
+        <option value="6">6 - pastosa</option><option value="7">7 - líquida</option>
+      </select></label>
+    {% for id, nome in [("dor", "Dor"), ("inchaco", "Inchaço"), ("gases", "Gases"), ("estresse", "Estresse")] %}
+    <label>{{ nome }} (0 a 10): <output>0</output> <input type="range" name="{{ id }}" min="0" max="10" value="0"></label>
+    {% endfor %}
+  </div>
+  <label class="espaco">O que comeu de diferente <textarea name="obs" rows="2" maxlength="500"></textarea></label>
+  <button class="principal">Salvar dia</button>
+  <p id="msg" role="status"></p>
+</form>
+<div id="medias"></div>
+<div id="registros" class="colunas"></div>
+{% endblock %}
+{% block script %}<script src="{{ url_for('static', filename='js/diario.js') }}"></script>{% endblock %}

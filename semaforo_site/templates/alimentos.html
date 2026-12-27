@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block titulo %}Alimentos{% endblock %}
+{% block conteudo %}
+<h1>Alimentos</h1>
+
+<details class="cartao">
+  <summary><b>Leitor de rótulo</b></summary>
+  <label>Cole ou digite os ingredientes <textarea id="rotulo" rows="4" maxlength="5000"></textarea></label>
+  <button type="button" class="principal" id="analisar">Analisar</button>
+  <div id="resultado" role="status"></div>
+</details>
+
+<div class="filtros">
+  <input id="busca" type="search" placeholder="Buscar entre {{ total }} alimentos" aria-label="Buscar alimento">
+  <select id="cor" aria-label="Semáforo">
+    <option value="">Todas as cores</option>
+    {% for id, nome in cores.items() %}<option value="{{ id }}">{{ nome }}</option>{% endfor %}
+  </select>
+  <select id="categoria" aria-label="Categoria">
+    <option value="">Todas as categorias</option>
+    {% for c in categorias %}<option>{{ c }}</option>{% endfor %}
+  </select>
+</div>
+<label class="marcar"><input type="checkbox" id="so-posso"> Só o que posso comer</label>
+<p class="fraco" id="contagem" role="status">Carregando…</p>
+<div id="lista"></div>
+<p class="fraco">Cores e porções aproximadas. Parte vem de materiais públicos da Universidade Monash e listas derivadas; pratos, produtos prontos e vários itens brasileiros são estimativas. O app oficial da Monash é a referência.</p>
+{% endblock %}
+{% block script %}<script src="{{ url_for('static', filename='js/alimentos.js') }}"></script>{% endblock %}
