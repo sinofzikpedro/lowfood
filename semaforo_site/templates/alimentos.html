@@ -1,29 +1,44 @@
 {% extends "base.html" %}
 {% block titulo %}Alimentos{% endblock %}
 {% block conteudo %}
-<h1>Alimentos</h1>
-
+<section class="catalogo-topo">
+  <span class="sobretitulo">Guia de alimentos</span>
+  <h1>Explore o catálogo</h1>
+  <p>Encontre alimentos por nome, categoria ou classificação. Abra um cartão para ver os detalhes.</p>
+</section>
+<section class="cartao painel-filtros" aria-label="Filtros do catálogo">
+  <div class="filtros">
+    <label>Buscar alimento <input id="busca" type="search" placeholder="Ex.: banana, arroz" autocomplete="off"></label>
+    <label>Classificação
+      <select id="cor"><option value="">Todas</option>
+      {% for id, nome in cores.items() %}<option value="{{ id }}">{{ nome }}</option>{% endfor %}
+      </select>
+    </label>
+    <label>Categoria
+      <select id="categoria"><option value="">Todas</option>
+      {% for c in categorias %}<option>{{ c }}</option>{% endfor %}</select>
+    </label>
+  </div>
+  <div class="linha">
+    <label class="marcar"><input type="checkbox" id="so-posso"> Mostrar somente opções verdes</label>
+    <button type="button" id="limpar">Limpar filtros</button>
+  </div>
+  <p class="fraco">A classificação é aproximada e pode variar com a porção e o preparo. Verde não garante ausência de alergênicos.</p>
+</section>
+<p class="fraco" id="contagem" role="status">Carregando…</p>
+<div id="lista" class="lista-cards"></div>
+<div class="paginacao" id="paginacao" hidden>
+  <button type="button" id="anterior">Anterior</button>
+  <span id="pagina-atual" aria-live="polite"></span>
+  <button type="button" id="proxima">Próxima</button>
+</div>
 <details class="cartao">
   <summary><b>Leitor de rótulo</b></summary>
+  <p class="fraco">A busca por palavras não substitui a leitura completa do rótulo e do aviso de alergênicos.</p>
   <label>Cole ou digite os ingredientes <textarea id="rotulo" rows="4" maxlength="5000"></textarea></label>
-  <button type="button" class="principal" id="analisar">Analisar</button>
+  <button type="button" class="principal" id="analisar">Verificar ingredientes</button>
   <div id="resultado" role="status"></div>
 </details>
-
-<div class="filtros">
-  <input id="busca" type="search" placeholder="Buscar entre {{ total }} alimentos" aria-label="Buscar alimento">
-  <select id="cor" aria-label="Semáforo">
-    <option value="">Todas as cores</option>
-    {% for id, nome in cores.items() %}<option value="{{ id }}">{{ nome }}</option>{% endfor %}
-  </select>
-  <select id="categoria" aria-label="Categoria">
-    <option value="">Todas as categorias</option>
-    {% for c in categorias %}<option>{{ c }}</option>{% endfor %}
-  </select>
-</div>
-<label class="marcar"><input type="checkbox" id="so-posso"> Só o que posso comer</label>
-<p class="fraco" id="contagem" role="status">Carregando…</p>
-<div id="lista"></div>
-<p class="fraco">Cores e porções aproximadas. Parte vem de materiais públicos da Universidade Monash e listas derivadas; pratos, produtos prontos e vários itens brasileiros são estimativas. O app oficial da Monash é a referência.</p>
+<p class="fraco">Itens sem dados verificados aparecem como “Sem dados”. Consulte uma fonte especializada e um nutricionista para decisões individuais. <a href="https://www.monashfodmap.com/about-fodmap-and-ibs/high-and-low-fodmap-foods/" rel="noopener noreferrer">Guia da Monash University</a>.</p>
 {% endblock %}
 {% block script %}<script src="{{ url_for('static', filename='js/alimentos.js') }}"></script>{% endblock %}

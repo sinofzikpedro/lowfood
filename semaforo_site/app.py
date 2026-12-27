@@ -17,7 +17,7 @@ app.config["MAX_CONTENT_LENGTH"] = 64 * 1024  # recusa envios grandes demais
 
 ALIMENTOS = regras.carregar_alimentos()
 CATEGORIAS = list(dict.fromkeys(a["categoria"] for a in ALIMENTOS))
-CORES = {"V": "Liberado", "A": "Porção pequena", "R": "Evitar", "N": "Sem teste"}
+CORES = {"V": "Baixo FODMAP", "A": "Porção pequena", "R": "Alto FODMAP", "N": "Sem dados"}
 GRUPOS = {"F": "frutanos", "G": "GOS", "L": "lactose", "U": "frutose em excesso",
           "S": "sorbitol ou outro poliol", "M": "manitol"}
 
